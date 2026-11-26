@@ -1433,14 +1433,14 @@
                     <div class="card-header">
                         <h2>إدارة الطلبات</h2>
                         <div>
-                            <select id="order-filter" class="status-select" onchange="renderOrders()">
-                                <option value="all">كل الطلبات</option>
-                                <option value="جديد">الجديدة</option>
-                                <option value="قيد التجهيز">قيد التجهيز</option>
-                                <option value="خرج للشحن">خرج للشحن</option>
-                                <option value="مكتمل">المكتملة</option>
-                                <option value="ملغي">الملغية</option>
-                            </select>
+<select id="order-filter" class="status-select" onchange="renderOrders()">
+    <option value="جديد" selected>الجديدة</option>
+    <option value="all">كل الطلبات</option>
+    <option value="قيد التجهيز">قيد التجهيز</option>
+    <option value="خرج للشحن">خرج للشحن</option>
+    <option value="مكتمل">المكتملة</option>
+    <option value="ملغي">الملغية</option>
+</select>
                         </div>
                     </div>
                     <div id="orders-container" class="orders-grid">
